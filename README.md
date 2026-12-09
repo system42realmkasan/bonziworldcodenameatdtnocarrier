@@ -3,4 +3,4 @@ go do whatever you want with it idc its slop
 and also credits to legacy .kr src
 
 
-development paused due to having permanent stress
+development resumed for now
